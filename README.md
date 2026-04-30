@@ -1,0 +1,1 @@
+Sistema de gestão de analise de documentos curriculares do ensino primário angolano, este sistema serve de analisador de Evolução Curricular Comparação Inteligente utilizando abordagem estatística via Matriz TF-IDF e Similaridade de Cosseno. Trata-se de um trabalho a nível de mestrado, na cadeira de Recuperação de informações em bases textuais mono-modal
